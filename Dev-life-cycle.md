@@ -13,7 +13,7 @@ Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes 
 Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. 
 
 # Integreren
-Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert.
+Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert. Daar had ik ook een error, na even googlen bleek ik het bestand svelte.config.js nodig te hebben. Nadat ik die erin had gezet lukte het om hem live te zetten.
 
 # Testen
 <img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/a526a2a5-4571-4a45-a128-40bcbec28020">
