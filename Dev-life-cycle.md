@@ -19,6 +19,8 @@ Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn websi
 <img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/a526a2a5-4571-4a45-a128-40bcbec28020">
 Ik heb een lighthouse accessibilty en performance test gedaan. Mijn performance score was 100 en mijn accessibilty score was 96 omdat ik vergeten was om mijn pagina een title te geven. Ik heb dit aangepast en nu is het wel een 100.
 
+Er zijn geen interacitve elementen dus er is ook nergens een focus.
+
 # Bronnen
 
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
