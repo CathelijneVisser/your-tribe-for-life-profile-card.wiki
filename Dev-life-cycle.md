@@ -10,13 +10,16 @@ Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes 
 
 # Bouwen
 
-Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. 
+Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. 
 
 # Integreren
-
+Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert.
 
 # Testen
 <img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/a526a2a5-4571-4a45-a128-40bcbec28020">
 Ik heb een lighthouse accessibilty en performance test gedaan. Mijn performance score was 100 en mijn accessibilty score was 96 omdat ik vergeten was om mijn pagina een title te geven. Ik heb dit aangepast en nu is het wel een 100.
 
 # Bronnen
+
+https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
+
