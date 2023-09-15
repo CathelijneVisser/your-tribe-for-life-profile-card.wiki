@@ -10,7 +10,15 @@ Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes 
 
 # Bouwen
 
-Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. Toen heb ik opnieuw de reposetory geforked. Ik heb 
+Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. Toen heb ik opnieuw de reposetory geforked. Ik heb eerst bij mijn repository svelte geinstaleerd door middel van deze regel in de terminal:
+<pre>npm create svelte@latest</pre>
+
+Daarna heb ik de slice machine geinstaleerd.
+<pre>npx @slicemachine/init@latest</pre>
+
+Toen heb ik de slicemachine opgestart en gekoppeld aan een prismic repository. 
+
+Ik heb 
 
 # Integreren
 Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert. Daar had ik ook een error, na even googlen bleek ik het bestand svelte.config.js nodig te hebben. Nadat ik die erin had gezet lukte het om hem live te zetten.
@@ -27,6 +35,7 @@ Ik heb mijn site door een html validator gegooid. Ik heb geen headings in mijn s
 
 # Bronnen
 Zelf gevonden bronnen:
+
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
 
 https://github.com/sveltejs/kit/tree/master/packages/adapter-vercel#readme
