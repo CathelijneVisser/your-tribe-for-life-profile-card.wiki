@@ -21,6 +21,10 @@ Ik heb een lighthouse accessibilty en performance test gedaan. Mijn performance 
 
 Er zijn geen interacitve elementen dus er is ook nergens een focus.
 
+Ik heb mijn site door een html validator gegooid
+![image](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/f0a7cff2-9717-4d88-a2f4-f2e46689b7fd)
+
+
 # Bronnen
 
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
