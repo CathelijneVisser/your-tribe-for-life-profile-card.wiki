@@ -10,7 +10,7 @@ Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes 
 
 # Bouwen
 
-Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. 
+Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. Toen heb ik opnieuw de reposetory geforked. Ik heb 
 
 # Integreren
 Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert. Daar had ik ook een error, na even googlen bleek ik het bestand svelte.config.js nodig te hebben. Nadat ik die erin had gezet lukte het om hem live te zetten.
@@ -21,12 +21,22 @@ Ik heb een lighthouse accessibilty en performance test gedaan. Mijn performance 
 
 Er zijn geen interacitve elementen dus er is ook nergens een focus.
 
-Ik heb mijn site door een html validator gegooid
-![image](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/f0a7cff2-9717-4d88-a2f4-f2e46689b7fd)
+Ik heb mijn site door een html validator gegooid. Ik heb geen headings in mijn section en ik gebruik trailing slashes. Dat zijn mijn enige errors. Ik heb geen headings nodig in mijn section en de trailing slashes komen voornamelijk door sveltekit.
+<img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/f0a7cff2-9717-4d88-a2f4-f2e46689b7fd" alt="">
 
 
 # Bronnen
-
+Zelf gevonden bronnen:
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
 
 https://github.com/sveltejs/kit/tree/master/packages/adapter-vercel#readme
+
+Door school aangeboden bronnen:
+
+https://learn.svelte.dev/tutorial/welcome-to-svelte
+
+https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started
+
+https://prismic.io/docs/svelte
+
+https://prismic.io/academy/prismic-and-nextjs/1-overview/1-intro
