@@ -8,6 +8,12 @@ En ik heb een project board gemaakt met alle taken. https://github.com/users/Cat
 
 Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes met informatie te maken waarbij het eerste kaartje een naam en foto heeft. Het tweede kaartje wat informatie over mij en op het derde kaartje staan contactgegevens.
 
+
+![823A6471-0CBE-48C2-8AC6-642D6376D89D](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/8e4b3484-5013-4c35-8bfd-d8ea5ec5df83)
+![A786492E-5C75-404E-9655-7A84FCA935EE](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/2885f01f-da5a-4ce5-bc2a-1f06f0429c55)
+![E51B28C3-0B1E-4889-8C31-2F562644690A](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/003dc73f-d4bd-4848-aea3-abd492a61e0c)
+
+
 # Bouwen
 
 Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. Toen heb ik opnieuw de reposetory geforked. Ik heb eerst bij mijn repository svelte geinstaleerd door middel van deze regel in de terminal:
