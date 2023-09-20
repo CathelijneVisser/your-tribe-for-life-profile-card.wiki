@@ -8,11 +8,13 @@ En ik heb een project board gemaakt met alle taken. https://github.com/users/Cat
 
 Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes met informatie te maken waarbij het eerste kaartje een naam en foto heeft. Het tweede kaartje wat informatie over mij en op het derde kaartje staan contactgegevens.
 
-
-![823A6471-0CBE-48C2-8AC6-642D6376D89D](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/8e4b3484-5013-4c35-8bfd-d8ea5ec5df83)
-![A786492E-5C75-404E-9655-7A84FCA935EE](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/2885f01f-da5a-4ce5-bc2a-1f06f0429c55)
 ![E51B28C3-0B1E-4889-8C31-2F562644690A](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/003dc73f-d4bd-4848-aea3-abd492a61e0c)
 
+Ik heb een ontwerp gemaakt, ik heb besloten om als achtergrond een zelfgemaakte tekening te plaatsten zodat het visitekaartje wat persoonlijker word. Ik had bedacht om de achtergrond naar benede te laten bewegen. En als je naar benede scrolled op mobile dat de site automatisch naar het volgende kaartje scrolled.
+
+![A786492E-5C75-404E-9655-7A84FCA935EE](https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/2885f01f-da5a-4ce5-bc2a-1f06f0429c55)
+
+Ik had even snel een breakdown voor de html en een beetje css gemaakt zodat ik daar minder over na hoeft te denken en mij beter kan focussen op prismic en sveltekit.
 
 # Bouwen
 
@@ -22,7 +24,11 @@ Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory gefo
 Daarna heb ik de slice machine geinstaleerd.
 <pre>npx @slicemachine/init@latest</pre>
 
-Toen heb ik de slicemachine opgestart en gekoppeld aan een prismic repository. 
+Toen heb ik de slicemachine opgestart en gekoppeld aan een prismic repository. Ik heb data in prismic gezet. Ik ben begonnen met de html voor de kaartjes neer zetten.
+
+Ik had problemen met de data fetchen omdat ik in prismic een name en uid anders waren. 
+
+Daarna heb ik de data bij de html erin gegooid en css toegevoegd.
 
 Ik heb 
 
