@@ -45,7 +45,7 @@ Ik heb mijn site door een html validator gegooid. Ik heb geen headings in mijn s
 <img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/f0a7cff2-9717-4d88-a2f4-f2e46689b7fd" alt="">
 
 
-# Bronnen
+## Bronnen
 Zelf gevonden bronnen:
 
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
