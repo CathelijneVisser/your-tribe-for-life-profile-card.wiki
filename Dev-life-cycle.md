@@ -1,10 +1,10 @@
-# Analyseren
+## Analyseren
 
 Ik heb de definitions of done doorgelezen. En in mijn wiki gezet zodat ik ze makelijk terug kan vinden.
 Ik heb de bronnen die aangeleverd zijn door school en nog een paar eigen bronnen doorgelezen. 
 En ik heb een project board gemaakt met alle taken. https://github.com/users/CathelijneVisser/projects/3 
 
-# Ontwerpen
+## Ontwerpen
 
 Ik heb een schets gemaakt voor mijn profile card. Ik heb besloten om 3 kaartjes met informatie te maken waarbij het eerste kaartje een naam en foto heeft. Het tweede kaartje wat informatie over mij en op het derde kaartje staan contactgegevens.
 
@@ -16,7 +16,7 @@ Ik heb een ontwerp gemaakt, ik heb besloten om als achtergrond een zelfgemaakte 
 
 Ik had even snel een breakdown voor de html en een beetje css gemaakt zodat ik daar minder over na hoeft te denken en mij beter kan focussen op prismic en sveltekit.
 
-# Bouwen
+## Bouwen
 
 Ik ben begonnen nadat ik de bronnen had bekeken. Ik heb eerst de reposetory geforked, toen heb ik geprobeerd sveltekit te instaleren. Ik had eerst per ongeluk bij het instaleren een nieuwe map in de reposetory gezet, dus toen moest ik de reposetory verwijderen. Toen heb ik opnieuw de reposetory geforked. Ik heb eerst bij mijn repository svelte geinstaleerd door middel van deze regel in de terminal:
 <pre>npm create svelte@latest</pre>
@@ -32,10 +32,10 @@ Daarna heb ik de data bij de html erin gegooid en css toegevoegd.
 
 Ik heb 
 
-# Integreren
+## Integreren
 Ik heb in een bron gevonden dat ik Netlify of Vercel kan gebruiken om mijn website via github live te zetten. Ik had eerst Netlify geprobeerd, maar daarbij kon hij niet bij de server. Dus toen heb ik vercel geprobeert. Daar had ik ook een error, na even googlen bleek ik het bestand svelte.config.js nodig te hebben. Nadat ik die erin had gezet lukte het om hem live te zetten.
 
-# Testen
+## Testen
 <img src="https://github.com/CathelijneVisser/your-tribe-for-life-profile-card/assets/112855711/a526a2a5-4571-4a45-a128-40bcbec28020">
 Ik heb een lighthouse accessibilty en performance test gedaan. Mijn performance score was 100 en mijn accessibilty score was 96 omdat ik vergeten was om mijn pagina een title te geven. Ik heb dit aangepast en nu is het wel een 100.
 
