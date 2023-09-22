@@ -50,7 +50,7 @@ Zelf gevonden bronnen:
 
 https://prismic.io/blog/svelte-sveltekit-tutorial#create-a-layout
 
-https://github.com/sveltejs/kit/tree/master/packages/adapter-vercel#readme
+https://kit.svelte.dev/docs/adapter-vercel
 
 Door school aangeboden bronnen:
 
